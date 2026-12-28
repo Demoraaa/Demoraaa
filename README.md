@@ -1,4 +1,5 @@
 <!-- ═══════════════════ HEADER BANNER BIRU ═══════════════════ -->
+<!-- HEADER BANNER BIRU -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,100:1d4ed8&height=180&section=header&text=DEMORAAA&fontSize=56&fontColor=e0f2fe&animation=fadeIn&fontAlignY=36&desc=Beginner%20Dev%20%7C%20Python%20%26%20Kotlin%20%26%20Web&descAlignY=58&descSize=16" alt="Header Banner" width="100%" />
 </p>
