@@ -165,6 +165,9 @@ Di luar ngoding, aku percaya bahwa konsistensi lebih penting daripada kesempurna
   <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Demoraaa&layout=compact&hide_border=true&border_radius=12&bg_color=0a192f&title_color=38bdf8&text_color=e0f2fe" alt="Top Languages" />
 </p>
 ---
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Demoraaa/Demoraaa/output/snake.svg" alt="Snake animation" width="100%" />
+</p>
 
 <!-- ═══════════════════ FOOTER ANIMASI ═══════════════════ -->
 <p align="center">
