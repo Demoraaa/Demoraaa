@@ -158,19 +158,11 @@ Di luar ngoding, aku percaya bahwa konsistensi lebih penting daripada kesempurna
 <!-- ═══════════════════ GITHUB STATS & ACTIVITY ═══════════════════ -->
 ## 📊 GitHub Stats & Activity
 
+<!-- GANTI BAGIAN STATS & TOP LANGUAGES DENGAN INI -->
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Demoraaa&show_icons=true&hide_border=true&border_radius=12&bg_color=0a192f&title_color=38bdf8&icon_color=3b82f6&text_color=e0f2fe" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Demoraaa&layout=compact&hide_border=true&border_radius=12&bg_color=0a192f&title_color=38bdf8&text_color=e0f2fe" alt="Top Languages" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=Demoraaa&show_icons=true&hide_border=true&border_radius=12&bg_color=0a192f&title_color=38bdf8&icon_color=3b82f6&text_color=e0f2fe" alt="GitHub Stats" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Demoraaa&layout=compact&hide_border=true&border_radius=12&bg_color=0a192f&title_color=38bdf8&text_color=e0f2fe" alt="Top Languages" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Demoraaa&hide_border=true&border_radius=12&background=0a192f&ring=38bdf8&fire=f59e0b&currStreakLabel=e0f2fe&sideLabels=93c5fd&dates=64748b" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Demoraaa&bg_color=0a192f&color=38bdf8&line=3b82f6&point=60a5fa&area=true&hide_border=true&radius=12" alt="Activity Graph" width="100%" />
-</p>
-
 ---
 
 <!-- ═══════════════════ FOOTER ANIMASI ═══════════════════ -->
